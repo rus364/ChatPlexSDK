@@ -1,0 +1,1 @@
+Unofficial PC port for Beat Saber 1.47.0 (38915). Use the submodule revisions pinned here. ChatPlexSDK is compiled into ChatPlexSDK_BS. The BeatSaberPlus release covers only MenuMusic. No songs or local settings are included.
